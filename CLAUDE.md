@@ -186,9 +186,22 @@ experiment/*  # Explorations
 
 ```bash
 # Development
-pnpm dev              # Start dev server
-pnpm build            # Production build
-pnpm preview          # Preview build
+pnpm dev              # Start dev server (runs: nuxt dev)
+pnpm build            # Production build (runs: nuxt build)
+pnpm preview          # Preview build (runs: nuxt preview)
+
+# Nuxt-Specific Commands (use npx nuxt [command])
+npx nuxt dev          # Start development server
+npx nuxt build        # Build for production
+npx nuxt preview      # Preview production build
+npx nuxt generate     # Generate static site
+npx nuxt analyze      # Analyze bundle size
+npx nuxt info         # Display project info
+npx nuxt prepare      # Prepare project types
+npx nuxt typecheck    # TypeScript checking (IMPORTANT: NOT 'pnpm typecheck'!)
+npx nuxt cleanup      # Remove cache and temp files
+npx nuxt upgrade      # Upgrade Nuxt and dependencies
+npx nuxt add [module] # Add Nuxt modules
 
 # Testing
 pnpm test            # All tests
@@ -198,7 +211,7 @@ pnpm test:e2e        # Playwright E2E
 # Code Quality
 pnpm lint            # ESLint
 pnpm lint:fix        # Auto-fix
-npx nuxt typecheck   # TypeScript (IMPORTANT: Use 'npx nuxt typecheck', NOT 'pnpm typecheck')
+npx nuxt typecheck   # TypeScript (ALWAYS use this, never 'pnpm typecheck')
 
 # NuxtHub
 nuxthub deploy       # Deploy to edge
