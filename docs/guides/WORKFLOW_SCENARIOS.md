@@ -2,6 +2,23 @@
 
 Practice these common development scenarios to master the Claude Code workflow. Each scenario shows the optimal command sequence and decision points.
 
+## Complete Feature Development with /workflow
+
+For complete features, use the workflow command that orchestrates the entire lifecycle:
+
+```
+You: /workflow create a complete user dashboard with stats
+
+[Claude orchestrates planning → implementation → testing → review]
+```
+
+This automatically:
+- Plans the architecture
+- Implements components
+- Adds tests
+- Reviews code quality
+- Suggests next steps
+
 ## Scenario 1: Building a User Authentication System
 
 ### Your Commands:

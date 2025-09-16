@@ -2,6 +2,23 @@
 
 ## Based on Anthropic's Internal Best Practices
 
+### Cost Optimization (From Anthropic's Experience)
+
+- **Use Sonnet for simple tasks** - Save 80% on cost
+- **Clear context at 50% usage** - Prevents slowdown
+- **Batch operations together** - Multiple edits in one message
+- **Use subagents** - Separate context = fewer tokens
+- **Enable hooks** - Reduces manual commands
+
+### The "Anthropic Way" of Using Claude Code
+
+1. **Clear aggressively** - Don't accumulate context
+2. **Use subagents liberally** - They're more efficient
+3. **Think for complex tasks** - Not for simple ones
+4. **Automate with hooks** - Reduce manual work
+5. **Test-driven development** - Write tests first
+6. **Visual-driven UI** - Mock → implementation
+
 ### 1. The "Plan → Act → Review" Pattern
 
 **Anthropic's most successful pattern for complex tasks:**

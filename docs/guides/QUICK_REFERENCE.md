@@ -6,19 +6,35 @@
 - `/brief [requirement]` - Structure vague tasks into clear plans
 - `/test [feature]` - Generate comprehensive tests
 - `/layer [domain]` - Create new domain layer
+- `/think [hard]` - Deep analysis for complex problems
+- `/workflow [task]` - Orchestrate complete feature development
+- `/parallel` - Execute multiple tasks simultaneously
+- `/refine` - Iterative code improvement
+- `/review` - Code review checklist
+- `/track [feature]` - Track decisions and context
 
 ### Agents (use @)
-- `@nuxt-ui-builder` - Create Nuxt UI 4 components
-- `@api-designer` - Design type-safe APIs
-- `@domain-architect` - Structure domain layers
+**Core:** `@ui-builder`, `@api-designer`, `@nuxt-architect`
+**Domain:** `@domain-architect`, `@template-scout`
+**Testing:** `@test-specialist`, `@test-fixer` (proactive)
+**Quality:** `@code-smell-detector`, `@code-reviewer-proactive` (proactive)
+**Workflow:** `@git-specialist`
 
 ## 🔧 Key Principles
 
 1. **Tool Order**: Nuxt MCP → Context7 (never skip MCP!)
-2. **One Domain = One Layer** (keep isolated)
-3. **Always use pnpm** (never npm/yarn)
-4. **Nuxt UI 4 only** (not v2/v3)
-5. **Test with Playwright** for E2E
+2. **VueUse First**: Always check VueUse composables before custom code
+3. **One Domain = One Layer** (keep isolated)
+4. **Always use pnpm** (never npm/yarn)
+5. **Nuxt UI 4 only** (not v2/v3)
+6. **Test with Playwright** for E2E
+
+## 🛡️ Safety Features
+
+- **Pre-edit validation**: Blocks sensitive files (.env, secrets)
+- **Post-edit formatting**: Auto-formats and type-checks
+- **Proactive agents**: Auto-review and test-fixing
+- **Exit code 2**: Blocks dangerous operations in hooks
 
 ## 📁 Project Structure
 

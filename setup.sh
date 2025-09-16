@@ -64,15 +64,17 @@ setup_project() {
         echo -e "${CYAN}   • /parallel - Orchestrate parallel tasks${NC}"
     fi
     
-    # Copy documentation files
-    if [ -f "$SETUP_DIR/QUICK_REFERENCE.md" ]; then
-        cp "$SETUP_DIR/QUICK_REFERENCE.md" "$PROJECT_DIR/"
-        echo "✅ Copied QUICK_REFERENCE.md"
+    # Copy documentation files to docs folder
+    mkdir -p "$PROJECT_DIR/docs/setup" "$PROJECT_DIR/docs/guides"
+
+    if [ -f "$SETUP_DIR/docs/guides/QUICK_REFERENCE.md" ]; then
+        cp "$SETUP_DIR/docs/guides/QUICK_REFERENCE.md" "$PROJECT_DIR/docs/guides/"
+        echo "✅ Copied docs/guides/QUICK_REFERENCE.md"
     fi
-    
-    if [ -f "$SETUP_DIR/SETUP_INSTRUCTIONS.md" ]; then
-        cp "$SETUP_DIR/SETUP_INSTRUCTIONS.md" "$PROJECT_DIR/"
-        echo "✅ Copied SETUP_INSTRUCTIONS.md"
+
+    if [ -f "$SETUP_DIR/docs/setup/SETUP_INSTRUCTIONS.md" ]; then
+        cp "$SETUP_DIR/docs/setup/SETUP_INSTRUCTIONS.md" "$PROJECT_DIR/docs/setup/"
+        echo "✅ Copied docs/setup/SETUP_INSTRUCTIONS.md"
     fi
     
     echo ""
@@ -187,8 +189,8 @@ echo "3. Use: @git-specialist for commits and PRs"
 echo "4. Run: /parallel for multi-task execution"
 echo ""
 echo -e "${GREEN}Documentation:${NC}"
-echo "  • Read SETUP_INSTRUCTIONS.md for detailed guide"
-echo "  • Keep QUICK_REFERENCE.md handy while coding"
+echo "  • Read docs/setup/SETUP_INSTRUCTIONS.md for detailed guide"
+echo "  • Keep docs/guides/QUICK_REFERENCE.md handy while coding"
 echo ""
 echo -e "${YELLOW}Pro Tip:${NC} Start with /brief for any new feature!"
 echo ""

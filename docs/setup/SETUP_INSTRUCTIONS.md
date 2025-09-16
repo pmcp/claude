@@ -25,13 +25,43 @@ Quick commands you can use in Claude Code:
 - **/brief** - Helps structure vague requirements into clear tasks
 - **/test** - Generates comprehensive tests with auth handling
 - **/layer** - Creates new domain layers with proper structure
+- **/think** - Deep analysis mode for complex problems
+- **/workflow** - Orchestrates complete feature development
+- **/parallel** - Executes multiple tasks simultaneously
+- **/refine** - Iterative code improvement
+- **/review** - Code review checklist
+- **/track** - Track decisions and context
 
 ### Agents
 Specialized assistants for specific tasks:
 
-- **@nuxt-ui-builder** - Creates Nuxt UI 4 components with proper patterns
+**Core Development:**
+- **@ui-builder** - Creates all Nuxt UI 4 components with VueUse integration
 - **@api-designer** - Designs type-safe APIs with NuxtHub integration
-- **@domain-architect** - Structures domain layers following DDD principles
+- **@nuxt-architect** - High-level Nuxt architecture decisions
+
+**Domain & Quality:**
+- **@domain-architect** - DDD expert, creates and manages domain layers
+- **@template-scout** - Finds existing solutions in templates
+- **@code-smell-detector** - Identifies code quality issues
+
+**Testing & Workflow:**
+- **@test-specialist** - Comprehensive testing and mocking expert
+- **@test-fixer** - Auto-fixes failing tests (proactive)
+- **@code-reviewer-proactive** - Auto-reviews after changes (proactive)
+
+**Workflow:**
+- **@git-specialist** - Git workflow automation
+
+### Hooks (Safety Features)
+Automated code quality and safety checks:
+
+- **Pre-edit validation** - Blocks edits to sensitive files (.env, secrets)
+- **Post-edit formatting** - Auto-formats code after changes
+- **Custom hooks** - Add your own validation/automation
+- **Exit code 2** - Use in hooks to block dangerous operations
+
+Configured via `.claude/hooks-config.json` and scripts in `.claude/hooks/`
 
 ## 🚀 Installation
 

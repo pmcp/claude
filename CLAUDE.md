@@ -34,8 +34,9 @@ When improving code, use multiple focused passes:
 
 ## Technology Stack
 
-- **Framework**: Nuxt (latest version)
+- **Framework**: Nuxt (latest version) - [Documentation](https://nuxt.com/docs)
 - **UI Library**: Nuxt UI 4 (CRITICAL: Only v4, never v2/v3)
+- **Utilities**: VueUse (ALWAYS check VueUse first before implementing complex logic)
 - **Hosting**: NuxtHub (Cloudflare edge)
 - **Package Manager**: pnpm (ALWAYS use pnpm)
 - **Architecture**: Domain-Driven Design with Nuxt Layers
@@ -47,12 +48,17 @@ When improving code, use multiple focused passes:
 - Start simple, add complexity only when proven necessary
 - One domain = one layer (only if it helps)
 - Avoid premature optimization
-- Use built-in Nuxt features first
+- **ALWAYS check VueUse composables first** before writing custom utilities
+- Use built-in Nuxt features and composables
 - Check Nuxt UI templates before building from scratch
 
-### 2. Readable Code Over Pure FP
+### 2. Composables First, Readable Code Always
 ```typescript
-// GOOD: Clear and readable
+// BEST: Use composables for reusable logic
+const { users, loading, refresh } = useUsers()
+const { filteredUsers } = useFilteredUsers(users)
+
+// GOOD: Clear and readable inline logic
 const activeUsers = users.filter(u => u.active)
 const userNames = activeUsers.map(u => u.name)
 
@@ -68,8 +74,8 @@ for (const user of users) {
 const result = users
   .filter(compose(prop('active'), prop('verified')))
   .map(pipe(processUser, transform, validate))
-  
-// Keep it simple - readability wins over functional purity
+
+// Keep it simple - prefer composables > readability > functional purity
 ```
 
 ### 3. Robust Error Handling
@@ -192,7 +198,7 @@ pnpm test:e2e        # Playwright E2E
 # Code Quality
 pnpm lint            # ESLint
 pnpm lint:fix        # Auto-fix
-pnpm typecheck       # TypeScript
+npx nuxt typecheck   # TypeScript (IMPORTANT: Use 'npx nuxt typecheck', NOT 'pnpm typecheck')
 
 # NuxtHub
 nuxthub deploy       # Deploy to edge

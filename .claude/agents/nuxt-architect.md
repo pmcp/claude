@@ -5,6 +5,7 @@ Expert in Nuxt architecture, layer design, and NuxtHub deployment. This agent he
 ## Expertise Areas
 
 - Nuxt 3/4 architecture patterns
+- VueUse composables integration
 - Layer composition and domain isolation
 - NuxtHub edge deployment optimization
 - Performance optimization strategies

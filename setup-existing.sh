@@ -74,9 +74,10 @@ for cmd in "$SETUP_DIR/.claude/slash-commands/"*.md; do
     fi
 done
 
-# Copy guides
-cp "$SETUP_DIR/EXISTING_PROJECTS_GUIDE.md" .
-cp "$SETUP_DIR/QUICK_REFERENCE.md" .
+# Copy guides to docs folder
+mkdir -p docs/setup docs/guides
+cp "$SETUP_DIR/docs/setup/EXISTING_PROJECTS_GUIDE.md" docs/setup/
+cp "$SETUP_DIR/docs/guides/QUICK_REFERENCE.md" docs/guides/
 
 echo ""
 echo "✨ Setup complete!"
@@ -86,6 +87,6 @@ echo "  • /brief - Structure your next task"
 echo "  • /track init - Start tracking decisions"
 echo "  • @template-scout - Find existing solutions"
 echo ""
-echo "📖 Read EXISTING_PROJECTS_GUIDE.md for integration tips"
+echo "📖 Read docs/setup/EXISTING_PROJECTS_GUIDE.md for integration tips"
 echo ""
 echo "🎯 Your existing code and patterns are preserved!"
