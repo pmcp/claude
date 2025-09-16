@@ -36,6 +36,7 @@ When improving code, use multiple focused passes:
 
 - **Framework**: Nuxt (latest version) - [Documentation](https://nuxt.com/docs)
 - **UI Library**: Nuxt UI 4 (CRITICAL: Only v4, never v2/v3)
+  - Common v4 changes: USeparator (not UDivider), USwitch (not UToggle), UDropdownMenu (not UDropdown), UToast (not UNotification)
 - **Utilities**: VueUse (ALWAYS check VueUse first before implementing complex logic)
 - **Hosting**: NuxtHub (Cloudflare edge)
 - **Package Manager**: pnpm (ALWAYS use pnpm)
